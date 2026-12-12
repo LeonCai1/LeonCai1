@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ziheng-cai/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/leon-cai/">LinkedIn</a> ·
   <a href="https://github.com/LeonCai1">GitHub</a>
 </p>
 
