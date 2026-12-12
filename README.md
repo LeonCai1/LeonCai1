@@ -1,57 +1,46 @@
-<h1 align="center">
-  <b>Leon Trips</b>
-</h1>
+<h1 align="center">Hi, I'm Leon 👋</h1>
 
-Heya! I'm Ziheng(Leon) Cai a CS student living in Urbana, IL. I'm looking for 
- SDE NG positions.</a>
-
-
-<br>
-<h3 align="center">Languages and Tools:</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kotlin,java,py,cpp,js,go,docker,postgres,sqlite,django,react,spring,redis,gradle," />
-  </a>
+  <strong>Ziheng (Leon) Cai</strong><br>
+  Software Engineer | ML Infrastructure · AI Systems · Backend Engineering<br>
+  San Jose, CA
 </p>
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,gcp,pytorch,idea,androidstudio,postman,linux,latex" />
-  </a>
+  <a href="https://www.linkedin.com/in/ziheng-cai/">LinkedIn</a> ·
+  <a href="https://github.com/LeonCai1">GitHub</a>
 </p>
-<br>
 
-<p><img align="right" width="350" height="350" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
+---
 
-```python
-class LeonTrips():
-    
-  def __init__(self):
-    self.name = "Ziheng(Leon) Cai";
-    self.username = "LeonCai1";
-    self.location = "IL, US";
-    self.WeChat = "Monologue_Leon";
-    self.LinkedIn ="ziheng-cai";
-  
-  def __str__(self):
-    return self.name
+### About me
 
-if __name__ == '__main__':
-    me = LeonTrips()
-```
-<img align="left" src="https://spotify-github-profile.vercel.app/api/view?uid=wi86p8xctfotk635o5v0bsmgm&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&bar_color_cover=true">
+I'm a software engineer with experience building **machine learning infrastructure, data platforms, and backend services** for autonomous driving.
 
-<img align="left" src="https://github-readme-stats-peach-chi.vercel.app/api/top-langs/?username=LeonCai1&hide=jupyter%20notebook,HTML&theme=dark&hide_progress=true&exclude_repo=CS598-MP2-Apache-Arrow">
+I enjoy working on the systems behind ML applications: distributed data processing, embedding and retrieval pipelines, scalable job orchestration, and tools that make engineers and researchers more productive.
 
-<!---------------->
+- 🎓 **M.C.S.**, University of Illinois Urbana-Champaign · **B.S. in Computer Science and Engineering**, The Ohio State University
+- 🔧 **Focus:** ML/AI Infrastructure, Distributed Systems, Backend Engineering
+- 📍 Based in the San Francisco Bay Area
+- 💼 Open to opportunities in **ML Infrastructure, AI Infrastructure, and Backend Engineering**
 
-<img style="margin: 10px 10px 10px 10px;"  src="https://github-readme-stats-peach-chi.vercel.app/api?username=LeonCai1&hide=stars,contribs&theme=merko&show_icons=true">
+### Selected engineering impact
 
-   
+- **ML data mining platform:** Improved effective data yield from **4% to 38%** and reduced mining workflow time by **83%**.
+- **Embedding and similarity search:** Built large-scale image indexing workflows with **Ray, FAISS, and Kubernetes**, shortening index availability from ~9 days to **1–3.4 days**.
+- **Agent-powered operations:** Built production workflows for natural-language data mining and end-to-end tracing, reducing routine on-call work by approximately **70%**.
+- **Platform engineering:** Standardized services with **Docker, Kubernetes, and Helm** to simplify deployments across three clusters.
 
-![LeonCai1' Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LeonCai1&custom_title=Leon%20Trips's%20Contribution%20Graph&theme=gruvbox&bg_color=282828&hide_border=true&line=d1a01f&point=c58545)
+### Languages & tools
 
-------
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,go,java,js,ts,react,fastapi,postgres,redis,elasticsearch,docker,kubernetes,aws,gcp,linux,git,pytorch&perline=9" alt="Languages and tools" />
+</p>
 
-Credit: [LeonCai1](https://github.com/LeonCai1)
+**Also working with:** Ray · FAISS · Airflow · ONNX · S3 · REST APIs · Distributed task scheduling
 
-Last Edited on: 03/JUL/2023
+### GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeonCai1&layout=compact&hide=jupyter%20notebook,html&theme=transparent&hide_border=true" alt="Leon's top GitHub languages" />
+</p>
